@@ -29,8 +29,7 @@
 
 [GLOBAL_FILTER]
 # 过滤标题党
-震惊
-
+/转发抽奖|集赞/
 
 
 # ───────────────────────────────────────────────────────────────
@@ -149,110 +148,104 @@
 
 [WORD_GROUPS]
 
-# ═══════════════════════════════════════════════════════════════
-#                         企业与品牌
-# ═══════════════════════════════════════════════════════════════
+[热度跟踪·AI总量]
+/(?<![A-Z])AI(?![A-Z])|人工智能|AIGC|生成式AI|生成式人工智能|大模型|(?<![A-Z])LLM(?![A-Z])/
 
-/胖东来|于东来/ => 胖东来
+[热度跟踪·OpenAI与ChatGPT]
+OpenAI
+ChatGPT
+/GPT-[0-9A-Za-z.]+/
 
-/深度求索|幻方量化|梁文锋|\bDeepSeek\b/ => DeepSeek
+[热度跟踪·Claude与Anthropic]
+Claude
+Anthropic
 
-/华为|任正非|余承东|鸿蒙|海思|昇腾|鲲鹏|\bHUAWEI\b|\bHarmonyOS\b|\bHiSilicon\b/ => 华为
+[热度跟踪·Gemini与Google]
+Gemini
+Google DeepMind
 
-/比亚迪|王传福|方程豹|腾势|仰望|弗迪|刀片电池|云辇|\bBYD\b|\bDenza\b|\bYangwang\b/ => 比亚迪
+[热度跟踪·DeepSeek]
+DeepSeek
+深度求索
+幻方量化
 
-/大疆|汪滔|灵眸|如影|\bDJI\b|\bRoboMaster\b|\bMavic\b|\bZenmuse\b/ => 大疆
+[热度跟踪·Kimi与月之暗面]
+Kimi
+月之暗面
+Moonshot AI
 
-/宇树|王兴兴|\bUnitree\b/ => 宇树机器人
+[热度跟踪·智谱与GLM]
+智谱
+ChatGLM
+/GLM-[0-9A-Za-z.]+/
 
-/智元|灵犀|稚晖君|彭志辉|AgiBot/ => 智元机器人
-/众擎|EngineAI|赵同阳/ => 众擎机器人
+[热度跟踪·通义与Qwen]
+通义千问
+/Qwen(?:-[0-9A-Za-z.]+)?/
 
-/黑神话|冯骥/ => 黑神话悟空
+[热度跟踪·豆包]
+豆包
+Doubao
 
-/影之刃零|梁其伟/ => 影之刃零
+[热度跟踪·MiniMax]
+/(?<![A-Za-z])MiniMax(?![A-Za-z])|海螺AI|海螺视频|abab-[0-9A-Za-z.]+/
 
-/三体|流浪地球|刘慈欣|郭帆/ => 三体/流浪地球
+[热度跟踪·文心与ERNIE]
+文心一言
+文心大模型
+ERNIE Bot
+/ERNIE-[0-9A-Za-z.]+/
 
-申奥
+[热度跟踪·海外模型与开源模型]
+/Llama(?:-[0-9A-Za-z.]+)?|Meta AI|Grok|xAI|Mistral/
 
-/京东|刘强东|\bJD\b|\bJingdong\b/ => 京东
+[产品与工具·AI编程助手]
+/Cursor|Windsurf|GitHub Copilot|Copilot|Claude Code|Codex CLI|OpenAI Codex|(?<![A-Za-z])Codex(?![A-Za-z])|Cline|Roo Code|Trae|通义灵码|CodeBuddy|Devin|Continue/
 
-/字节|张一鸣|梁汝波|抖音|\bByteDance\b|\bTikTok\b|\bDouyin\b|\bLark\b|\bCapCut\b/ => 字节跳动
+[产品与工具·AI办公]
+/AI办公|WPS AI|飞书智能伙伴|钉钉AI|腾讯ima|Notion AI|Microsoft Copilot|Office Copilot/
 
-/腾讯|鹅厂|马化腾|微信|QQ|天美|阅文集团|微众银行|\bTencent\b|\bPony Ma\b|\bWeChat\b|\bLightSpeed\b|\bWeBank\b/ => 腾讯
+[产品与工具·AI工作助手]
+/(?<![A-Za-z0-9_])Deepseek Harness(?![A-Za-z0-9_])/
+/(?<![A-Za-z0-9_])dsh(?![A-Za-z0-9_])/
+/(?<![A-Za-z0-9_])(?:Work Buddy|WorkBuddy)(?![A-Za-z0-9_])/
 
-/qwen|minimax|glm/ => 国产开源模型
+[产品与工具·AI搜索与研究]
+/Perplexity|秘塔AI搜索|纳米AI搜索|天工AI搜索|夸克AI搜索|ChatGPT Search|Deep Research/
 
-/特斯拉|马斯克|\bTesla\b|\bElon Musk\b|\bCybertruck\b|\bModel 3\b|\bModel Y\b|\bModel S\b|\bModel X\b|\bFSD\b/ => 特斯拉
+[产品与工具·图像与视频生成]
+/Midjourney|Sora|Veo|Runway|可灵|即梦|Seedance|Stable Diffusion|FLUX|Nano Banana|海螺视频/
 
-/英伟达|黄仁勋|\bNVIDIA\b|\bGeForce\b|\bRTX\b|\bCUDA\b|\bJensen Huang\b/ => 英伟达
-/苏姿丰|锐龙|霄龙|\bAMD\b|\bRyzen\b|\bEPYC\b|\bRadeon\b|\bLisa Su\b/ => AMD
+[玩法与技术·Agent与智能体]
+/AI Agent|AI智能体|智能体|Agentic|多智能体|自主智能体|OpenClaw|OpenHands|CrewAI|LangGraph|AutoGen/
 
-/微软|\bMicrosoft\b|\bWindows\b|\bAzure\b|\bSatya Nadella\b|\bCopilot\b/ => 微软
-/谷歌|皮查伊|安卓|油管|\bGoogle\b|\bAlphabet\b|\bAndroid\b|\bChrome\b|\bYouTube\b|\bGemini\b|\bDeepMind\b|\bWaymo\b/ => 谷歌
-/库克|\biPhone\b|\biPad\b|\bMacBook\b|\biOS\b|\bVision Pro\b|\bAirPods\b|\bApple\b|\bTim Cook\b/ => 苹果
+[玩法与技术·Vibe Coding]
+/Vibe Coding|vibecoding|氛围编程/
 
-/\bOpenAI\b|\bChatGPT\b|\bSora\b|\bDALL-E\b|\bSam Altman\b|\bGreg Brockman\b/ => OpenAI
-/\bAnthropic\b|\bClaude\b|\bDario Amodei\b/ => Claude
+[玩法与技术·MCP与Agent Skills]
+/Model Context Protocol|MCP协议|MCP服务器|MCP客户端|MCP Server|Agent Skills|Claude Skills|OpenAI Skills|SKILL\.md/
 
+[玩法与技术·RAG与知识库]
+/检索增强生成|(?<![A-Za-z])RAG(?![A-Za-z])|GraphRAG|向量数据库|知识库问答/
 
-# ═══════════════════════════════════════════════════════════════
-#                         国家与地区
-# ═══════════════════════════════════════════════════════════════
+[玩法与技术·部署、推理与端侧模型]
+/Ollama|vLLM|llama\.cpp|SGLang|LM Studio|本地部署|端侧大模型|模型量化|模型蒸馏|推理引擎|推理框架/
 
-[中国]
-国产
-中国
+[玩法与技术·多模态与推理]
+/多模态|推理模型|Reasoning Model|长上下文|Context Engineering|世界模型|具身智能|物理AI|端侧AI|MoE|合成数据|Computer Use/
 
-[东亚]
-日本
-朝鲜
-韩国
+[升温捕捉·新品发布与版本动作]
++/(?<![A-Z])AI(?![A-Z])|人工智能|大模型|模型|LLM|智能体|Agent|DeepSeek|OpenAI|Claude|Gemini|Kimi|Qwen|GLM|MiniMax|豆包|可灵|即梦|Sora|Veo|Cursor|MCP/
++/(发布|推出|上线|开源|更新|升级|预览|内测|公测|接入|开放权重|免费开放|降价)/
 
-[北美]
-美国
-加拿大
+[升温捕捉·开源与开发者生态]
++/(?<![A-Z])AI(?![A-Z])|人工智能|大模型|模型|LLM|智能体|Agent|MCP|RAG|推理/
++/(开源|GitHub|权重|SDK|API|框架|插件|集成|兼容|接入|部署|工具链)/
 
-[西欧]
-法国
-英国
+[升温捕捉·资本、政策与争议]
++/(?<![A-Z])AI(?![A-Z])|人工智能|大模型|模型|智能体|生成式|数据/
++/(融资|并购|收购|估值|监管|政策|诉讼|侵权|版权|安全|漏洞|事故|泄露|裁员|封禁|禁用|降价|涨价)/
 
-/俄罗斯|俄国/ => 俄罗斯
-
-印度
-
-
-# ═══════════════════════════════════════════════════════════════
-#                         科技领域
-# ═══════════════════════════════════════════════════════════════
-
-[AI 相关]
-/(?<![a-zA-Z])ai(?![a-zA-Z])/
-人工智能
-
-[芯片]
-芯片
-光刻机
-半导体
-
-/水电|雅鲁藏布江/ => 水电
-/光伏|太阳能/ => 光伏
-核能
-能源
-
-/自动驾驶|无人驾驶|智驾/ => 自动驾驶
-
-机器人
-/机械狗|四足/ => 机器狗
-具身智能
-
-/月球|登月|火星|宇宙|飞船|航天|空间站|卫星/ => 航天
-
-# 前沿科技
-量子
-脑机
-基因
-
-# 产业政策
-生产力
+[教程长尾·AI实操]
++/(?<![A-Z])AI(?![A-Z])|人工智能|大模型|LLM|智能体|Agent|ChatGPT|Claude|Gemini|DeepSeek|Kimi|Qwen|GLM|Cursor|Codex|MCP|RAG/
+/教程|实战|上手|使用指南|工作流|提示词|Prompt|配置|实测|拆解|案例|自动化/
